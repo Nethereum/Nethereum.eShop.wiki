@@ -14,3 +14,5 @@ Whist unlikely to disappear, nothing ensures the future existence of this GTIN a
 
 ## Supply chain, stock management and transferring ownership
 
+## Reviews
+
