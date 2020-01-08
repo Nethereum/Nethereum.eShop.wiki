@@ -13,6 +13,8 @@ Books have ISBN / EAN as a unique product identifier, and also we have now a glo
 Whist unlikely to disappear, nothing ensures the future existence of this GTIN and product information, so in phase 1 all the eShop product information (books) will be stored in IPFS together with their images, and future phases in a Product Information blockchain.
 
 ## Supply chain, stock management and transferring ownership
+The life-cycle of a product does not start normally on the store front (eShop), if is not manufactured there or is a service only store front (services could be anything from software engineering to project management, or any building trade). Products can be manufactured somewhere, bought whole sale and resell in the shop itself. A buyer may buy multiple items of a specific product and re-sell them as part of their business or simply not have use for it anymore and wants to give it to somebody else.
+
 
 ## Reviews
 
