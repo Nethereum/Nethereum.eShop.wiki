@@ -6,10 +6,11 @@ As a customer any purchase (proof of purchase) will need to be long lived past t
 For this reason, the purchase information will be stored on chain, as it will provide a permanent receipt of purchase of a product.
 
 ## Product information and unique identification
-Having a receipt of a purchase stored on chain will 
+Having a receipt of a purchase stored on chain will not be enough to validate a purchase, a global identification number is required to match the product to a purchase, together with the information of that products.
 
-## Stock management and supply chain
+Books have ISBN / EAN as a unique product identifier, and also we have now a global standard for all products GTIN (Global Trade Item Number) which also contains the ISBN / EAN and we have chosen for the eShop. https://en.wikipedia.org/wiki/Global_Trade_Item_Number
 
-## Transferring ownership
+Whist unlikely to disappear, nothing ensures the future existence of this GTIN and product information, so in phase 1 all the eShop product information (books) will be stored in IPFS together with their images, and future phases in a Product Information blockchain.
 
-##
+## Supply chain, stock management and transferring ownership
+
