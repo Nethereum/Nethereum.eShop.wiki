@@ -46,7 +46,15 @@ Manual backoffice for demonstration
 * As a user I want to return an item
 * As a delivery person I want to be able to sign collection of an order / item (that could be at warehouse or a returned item)
 
-    
+Statuses order from Kevin
+enum PoItemStatus
+    {
+        Initial,                // 0  expect never to see this
+        Created,                // 1  PO item has been created in the contract 
+        AcceptedSoCreated,      // 2  PO item has been accepted by the seller and a corresponding SO item created 
+        GoodsIssue,             // 3  PO item has been
+
+ 
 Phase 2 (Tokens!)
 
 2 Any user can go to the ethereum smart contract and enter items that wants to buy (these won't include any pricing and not attached to a quotation necessarily), then the eShop backend processing can automate the quotation to price the books.
