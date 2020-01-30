@@ -12,17 +12,17 @@
 * As a user (administrator) I want to login to the system using my Ethereum account so that I can access my areas without using email and password
   - If a external user has logged in for the first time will be prompted to enter more details if wanted to create a record in the system
 * As a user I want to complete an order using the items on my basket
-- Step 1 : The system will validate if user is authenticated (if not login.. process with redirect)
-- Step 2 : The system will confirm delivery address (and allow user to add address to their profile)
-- Step 3.1: Validation (Wonka) delivery rights, validate stock
-- Step 3.2: The system will calculate delivery cost (method) and taxes (Wonka) 
-- Step 5: The system will display the user overall quote information
-- Step 6: User will confirm and submit order / quote to blockchain. (with quotation id, wonka rule id and eshop signature of request)
+  - Step 1 : The system will validate if user is authenticated (if not login.. process with redirect)
+  - Step 2 : The system will confirm delivery address (and allow user to add address to their profile)
+  - Step 3.1: Validation (Wonka) delivery rights, validate stock
+  - Step 3.2: The system will calculate delivery cost (method) and taxes (Wonka) 
+  - Step 5: The system will display the user overall quote information
+  - Step 6: User will confirm and submit order / quote to blockchain. (with quotation id, wonka rule id and eshop signature of request)
 An order is signed and confirmed by the system submitted to the smart contract (and smart contract validates and attaches the address to order). 
 A quotation will have a expiry date, as this may not be submitted straight away.
 Notes: The order will not include user delivery postal address
 
-- Step submission: 
+   - Step submission: 
      + Order gets created by the system and signed internally for verification
      + Order is submitted to Nethereum.UI to sign, submit the transaction (i.e Metamask)
      + System waits for transaction hash to store.
