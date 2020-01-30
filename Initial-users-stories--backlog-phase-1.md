@@ -52,7 +52,11 @@ enum PoItemStatus
         Initial,                // 0  expect never to see this
         Created,                // 1  PO item has been created in the contract 
         AcceptedSoCreated,      // 2  PO item has been accepted by the seller and a corresponding SO item created 
-        GoodsIssue,             // 3  PO item has been
+    GoodsIssue,             // 3  PO item has been posted or issued by the seller
+        GoodsReceived,          // 4  PO item has been received by the buyer or escrow time exceeded
+        CompletedPaid,          // 5  PO item is complete and escrow funds released to the buyer wallet
+        CancelledRefund,        // 6  PO item has been successfully cancelled and funds refunded to buyer wallet
+        Rejected                // 7  PO item has been rejected by the seller
 
  
 Phase 2 (Tokens!)
