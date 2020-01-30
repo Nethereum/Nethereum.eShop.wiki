@@ -1,52 +1,52 @@
-
-Front end bit
 * As user I want Search Product catalogue so I can find a product to add to basket
   - Search by product name (ie book title)
   - Search by product brand (ie book author)
   - Sort by product rank (top sold)
-- name, author, price (dai) 
+  - Fields to display name, author, price (dai) Dai matches USD, so it will be the main currency.
 * As a user I want to see Top / Recommend products to help me decide what to buy
 * As a user I want to see the details of a product
-(Schema etc info)
-* As user I want to see the total items in my basket, so that I can validate that I have purchases to complete
-* As user I want to Add Product to basket
-* As user I want to see the Products in my basket 
-* As user I want to see the total price of my basket 
-* As a user I want to login to the system using my Ethereum account so that I can access my areas without using email and password
+  - Fields to display name, author, description, price (dai) Dai matches USD
+* As a user I want to add a (multiple) product(s) to the basket so I can make one single order with multiple line items.
+* As a user I want to see the total items in my basket (banner), so that I can validate that I have purchases to complete
+* As a user I want to see the products in my basket and total price.
+* As a user (administrator) I want to login to the system using my Ethereum account so that I can access my areas without using email and password
   - If a external user has logged in for the first time will be prompted to enter more details if wanted to create a record in the system
 * As a user I want to complete an order using the items on my basket
 - Step 1 : The system will validate if user is authenticated (if not login.. process with redirect)
-- Step 2 : The sytem will confirm delivery address (and allow user to add address to their profile)
+- Step 2 : The system will confirm delivery address (and allow user to add address to their profile)
 - Step 3.1: Validation (Wonka) delivery rights, validate stock
 - Step 3.2: The system will calculate delivery cost (method) and taxes (Wonka) 
-- Step 5: The system will display user overall information
+- Step 5: The system will display the user overall quote information
 - Step 6: User will confirm and submit order / quote to blockchain. (with quotation id, wonka rule id and eshop signature of request)
-An order is signed and confirmed by the eShop submitted to the smart contract (and smart contract validates and attaches the address to order) How long is a quotation valid?
-
+An order is signed and confirmed by the system submitted to the smart contract (and smart contract validates and attaches the address to order). 
+A quotation will have a expiry date, as this may not be submitted straight away.
 Notes: The order will not include user delivery postal address
+
 - Step submission: 
-     + Order gets created by the eshop and signed internally for verification
-     + Order is submitted to Nethereum.Ui (Metamask) and await for transaction hash
-     + If failed basket remain the same
-     + On transaction hash response (we dont not yet if mined) the hash is added to the basket (status not confirmed in chain)
-     + Backoffice can start checking for hashes to validate if in chain and start fulfilment process using the quote number / nonce
+     + Order gets created by the system and signed internally for verification
+     + Order is submitted to Nethereum.UI to sign, submit the transaction (i.e Metamask)
+     + System waits for transaction hash to store.
+     + If submission fails the basket remains the same
+     + On transaction hash response (we don't not yet if mined) the hash is added to the basket (status not confirmed in chain)
+     + Back office service can start checking for hashes to validate if in chain and start fulfillment process using the quote number / nonce
 
-* As a user I want to resubmit my order on order submission failed (txn receipt of the txn hash)
-   
-* As a user I want to order future released items (proof of order, token who bought it first!)
+* As a user I want to resubmit my order on order submission failed (out of gas, smart contract error, etc)  
+* As a user I want to order future released items (included proof of order)
+* As a user I want to create orders directly in Ethereum using a previously approved quotation (could be done using an api)
+* As a system I want to create quotations using an api
+Input : Signed order items, address, delivery address id (address required to calculate delivery cost, taxes and approved country of delivery)
 
-Manual backoffice for demonstration
+Manual back-office for demonstration
 
 * As an administrator I want to see new orders
-* As an administrator I want to mark as accepted the order Accepted, Ready for Shipment, In Transit, Delivered
-* As a delivery person I want to be able to sign delivery of an order / item
-
+* As an administrator I want to mark as accepted the order Accepted, Ready for Shipment, In Transit, Delivered (see smart contract statuses)
+* As a delivery company I want to be able to sign the collection of an order / item (that could be at warehouse or a returned item)
+* As a delivery company I want to be able to sign the delivery of an order / item
 * As a user I want to cancel an order
 * As a user I want to have a token to validate proof of purchase / ownership of a product
 * As a user I want to return an item
-* As a delivery person I want to be able to sign collection of an order / item (that could be at warehouse or a returned item)
 
-Statuses for PO Items from Kevin
+Statuses for PO Items 
 ```
 enum PoItemStatus
 {
@@ -62,9 +62,3 @@ enum PoItemStatus
 }
 ```
  
-Phase 2 (Tokens!)
-
-2 Any user can go to the ethereum smart contract and enter items that wants to buy (these won't include any pricing and not attached to a quotation necessarily), then the eShop backend processing can automate the quotation to price the books.
-The user will need to provide information of delivery postal address to 
-
-Remember API!!! Ethereum 
