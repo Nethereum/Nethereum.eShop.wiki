@@ -46,20 +46,20 @@ Manual backoffice for demonstration
 * As a user I want to return an item
 * As a delivery person I want to be able to sign collection of an order / item (that could be at warehouse or a returned item)
 
-Statuses order from Kevin
+Statuses for PO Items from Kevin
 ```
-    enum PoItemStatus
-    {
-        Initial,                // 0  expect never to see this
-        Created,                // 1  PO item has been created in the contract
-        Accepted,               // 2  PO item has been accepted by the seller and a corresponding SO item created
-        Rejected,               // 3  PO item has been rejected by the seller
-        ReadyForGoodsIssue,     // 4  PO item is ready for goods issue
-        GoodsIssued,            // 5  PO item has been posted or issued by the seller
-        GoodsReceived,          // 6  PO item has been received by the buyer or escrow time exceeded
-        Completed,              // 7  PO item is complete and escrow funds released to the buyer wallet
-        Cancelled               // 8  PO item has been successfully cancelled and funds refunded to buyer wallet
-    }
+enum PoItemStatus
+{
+    Initial,            // 0  expect never to see this
+    Created,            // 1  PO item has been created in the contract
+    Accepted,           // 2  PO item has been accepted by the seller and a corresponding SO item created
+    Rejected,           // 3  PO item has been rejected by the seller
+    ReadyForGoodsIssue, // 4  PO item is ready for goods issue
+    GoodsIssued,        // 5  PO item has been posted or issued by the seller
+    GoodsReceived,      // 6  PO item has been received by the buyer or escrow time exceeded
+    Completed,          // 7  PO item is complete and escrow funds released to the buyer wallet
+    Cancelled           // 8  PO item has been successfully cancelled and funds refunded to buyer wallet
+}
 ```
  
 Phase 2 (Tokens!)
