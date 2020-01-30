@@ -27,7 +27,7 @@ Notes: The order will not include user delivery postal address
      + Order is submitted to Nethereum.UI to sign, submit the transaction (i.e Metamask)
      + System waits for transaction hash to store.
      + If submission fails the basket remains the same
-     + On transaction hash response (we don't not yet if mined) the hash is added to the basket (status not confirmed in chain)
+     + On transaction hash response (we don't know yet if mined) the hash is added to the basket (status not confirmed in chain)
      + Back office service can start checking for hashes to validate if in chain and start fulfillment process using the quote number / nonce
 
 * As a user I want to resubmit my order on order submission failed (out of gas, smart contract error, etc)  
