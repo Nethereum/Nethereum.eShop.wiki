@@ -41,7 +41,7 @@ Input : Signed order items, address, delivery address id (address required to ca
   - Option 1: General stock, account ownership of tokens in an ERC20 smart contract (ie 20 tokens per book of 1000 published)
   - Option 2: Limited edition stock, ownership per item using ERC721
 * As a user I want to keep payment in escrow until item(s) are received
-* As a store owner I want to received automated payment if user has not acknowledge receipt after 30 days.
+* As a store owner I want to receive automated payment if user has not acknowledge receipt after 30 days.
 
 
 Manual back-office for demonstration
