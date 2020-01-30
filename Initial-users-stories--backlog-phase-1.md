@@ -35,6 +35,11 @@ Notes: The order will not include user delivery postal address
 * As a user I want to create orders directly in Ethereum using a previously approved quotation (could be done using an api)
 * As a system I want to create quotations using an api
 Input : Signed order items, address, delivery address id (address required to calculate delivery cost, taxes and approved country of delivery)
+* As a user I want to list all my orders associated with my address for proof of purchase, independently of the eShop
+* As a user I want a token per each product purchased to have proof of ownership
+* As a user I want to keep payment in escrow until item(s) are received
+* As a store owner I want to received automated payment if user has not acknowledge receipt after 30 days.
+
 
 Manual back-office for demonstration
 
