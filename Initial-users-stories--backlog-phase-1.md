@@ -52,7 +52,11 @@ Manual back-office for demonstration
 * As a delivery company I want to be able to sign the delivery of an order / item
 * As a user I want to cancel an order
 * As a user I want to have a token to validate proof of purchase / ownership of a product
-* As a user I want to return an item
+* As a user I want to return an items
+
+Smart contracts
+* As a shop owner / seller I want to register my shop in the purchase order smart contract to manage my purchase process
+* As a shop owner / seller I want to set my signature address to verify quotations are created by myself so that users do not submit invalid quotations.
 
 Statuses for PO Items 
 ```
