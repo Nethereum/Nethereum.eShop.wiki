@@ -1,0 +1,1 @@
+![PV](https://metadatadojo.files.wordpress.com/2020/02/purchase_validation_example.prototype.pdf)
