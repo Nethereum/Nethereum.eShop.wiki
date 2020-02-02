@@ -1,0 +1,1 @@
+![VAT Calculation Rules](https://metadatadojo.files.wordpress.com/2020/02/vatcalculationexample.prototype.rules_.png)
