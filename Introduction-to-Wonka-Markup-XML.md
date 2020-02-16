@@ -3,11 +3,11 @@ The markup language for Wonka is very basic and meant to be readable by most use
 ## Operators
 These are the codes that indicate the operation of a single rule (i.e., <eval>).  The grammar of a rule resembles the following:
 
-**<eval id="shorthand_name_of_rule">(DataSource.AttributeName) OPERATOR ('???')</eval>**
+**<eval id="shorthand_name_of_rule1">(DataSourceId.AttributeName) OPERATOR ('LiteralVal')</eval>**
 
-**<eval id="shorthand_name_of_rule">(DataSource.AttributeName) OPERATOR (DataSource.OtherAttributeName)</eval>**
+**<eval id="shorthand_name_of_rule2">(DataSourceId.AttributeName) OPERATOR (DataSource.OtherAttributeName)</eval>**
 
-**<eval id="shorthand_name_of_rule">(DataSource.AttributeName) OPERATOR ('???', DataSource.OtherAttributeName)</eval>**
+**<eval id="shorthand_name_of_rule3">(DataSourceId.AttributeName) OPERATOR ('LiteralVal', DataSourceId.OtherAttributeName)</eval>**
 
 Where the LHV (i.e., left-hand value) is always an Attribute and the RHV (i.e., right-hand value) of the rule can be a literal value, an Attribute, or a set of values that can be combination of literal values and Attributes.
 
@@ -38,3 +38,7 @@ These operators are not yet supported, but there are tentative plans to support 
 
 * **EXISTS AS**
 * **DEFAULT**
+
+Using the extensibility of the Wonka engine, you can also create your own custom operators, which are then attached to a C# delegate supplied by you.  Let's say that you define a custom operator called 'DoSomethingSpecial', which then accepts a parameter list of 3 values.  Your usage of the operator would then result in a rule resembling the following:
+
+**<eval id="shorthand_name_of_rule4">(DataSourceId.AttributeName) DoSomethingSpecial ('LiteralVal1', DataSourceId.OtherAttributeName, 'LiteralVal2')</eval>**
