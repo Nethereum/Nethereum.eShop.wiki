@@ -76,6 +76,6 @@ These operators are not yet supported, but there are tentative plans to support 
 * **EXISTS AS**
 * **DEFAULT**
 
-Using the extensibility of the Wonka engine, one can also create their own custom operators, which are then attached to a C# delegate (or in advanced cases, a method on a Solidity contract).  Let's say that one defines a custom operator called 'DoSomethingSpecial', which then accepts a parameter list of 3 values.  The usage of the operator would then result in a rule resembling the following:
+Using the extensibility of the Wonka engine, one can also create their own custom operators, which are then attached to a C# delegate (or, in advanced cases, a method on a Solidity contract).  Let's say that one defines a custom operator called 'DoSomethingSpecial', which then accepts a parameter list of 3 values.  The usage of the operator would then result in a rule resembling the following:
 
 **&lt;eval id="shorthand_name_of_rule4"&gt;(DataSourceId.AttributeName) DoSomethingSpecial ('LiteralVal1', DataSourceId.OtherAttributeName, 'LiteralVal2')&lt;/eval&gt;**
