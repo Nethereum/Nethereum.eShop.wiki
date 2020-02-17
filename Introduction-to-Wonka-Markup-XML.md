@@ -48,9 +48,9 @@ These are the codes that indicate the operation of a single rule (i.e., <eval>).
 
 **&lt;eval id="shorthand_name_of_rule3"&gt;(DataSourceId.AttributeName) OPERATOR ('LiteralVal', DataSourceId.OtherAttributeName)&lt;/eval&gt;**
 
-The value represented by **DataSourceId.AttributeName** is the primary focus of the rule.  The DataSourceId represents a data provider (i.e., a C# delegate, a table, a Solidity contract, etc.) and the AttributeName represents a particular data point that can be given by the data provider.  Both Sources and Attributes are defined with the data domain, which should be instantiated before the Wonka rules engine is instantiated with the rules (i.e., markup XML).
+Where the LHV (i.e., left-hand value) of a rule is always an AttributeName and the RHV (i.e., right-hand value) of the rule can be a literal value, an Attribute, or a set of values that can be combination of literal values and Attributes.
 
-Where the LHV (i.e., left-hand value) is always an Attribute and the RHV (i.e., right-hand value) of the rule can be a literal value, an Attribute, or a set of values that can be combination of literal values and Attributes.
+The value represented by **DataSourceId.AttributeName** is the primary focus of the rule.  The DataSourceId represents a data provider (i.e., a C# delegate, a table, a Solidity contract, etc.) and the AttributeName represents a particular data point that can be given by the data provider.  Both Sources and Attributes are defined with the data domain, which should be instantiated before the Wonka rules engine is instantiated with the rules (i.e., markup XML).
 
 Below is a list of available operators that are ready to use:
 
