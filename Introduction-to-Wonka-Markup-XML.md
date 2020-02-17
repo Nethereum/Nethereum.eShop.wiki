@@ -1,8 +1,8 @@
-The markup language for Wonka is very basic and meant to be readable by most users.
+The markup language for the Wonka rules engine is very basic and meant to be readable by most users.
 
 ## General Structure
 
-In general, Wonka rules are collected into logical units called Rulesets, and Rulesets can be nested within one another, much like any conditional path for programming.  Any entire collection of Rulesets, with one node as its root, is called a Ruletree.
+In general, Wonka rules are collected into a logical unit called a **Ruleset**, and Rulesets can be nested within one another, much like any conditional path for programming.  Any entire collection of Rulesets, with one node as its root, is called a **Ruletree**.
 
 Take the following example:
 
@@ -35,9 +35,9 @@ Take the following example:
 </RuleTree>
 ```
 
-The first &lt;if&gt; tag (with the description starting with "Set the status...") is the root node (i.e., root Ruleset) of the Ruletree.  The &lt;criteria&gt; tag acts as the container for the rules of a Ruleset, and their collective evaluation (applying either AND/OR to the rules) will determine if we will follow the path deeper into this branch.  (Each rule within the &lt;criteria&gt; composite is represented by an &lt;eval&gt; tag.)  A &lt;if&gt; tag is a Ruleset that acts like a branch node, while a &lt;validate&gt; tag indicates a Ruleset acting as a leaf node.
+The first **&lt;if&gt;** tag (with the description starting with "Set the status...") is the root node (i.e., root Ruleset) of the Ruletree.  The **&lt;criteria&gt;** tag acts as the container for the rules of a Ruleset, and their collective evaluation (applying either AND/OR to the rules) will determine if we will follow the path deeper into this branch.  (Each rule within the &lt;criteria&gt; composite is represented by an &lt;eval&gt; tag.)  A &lt;if&gt; tag is a Ruleset that acts like a branch node, while a &lt;validate&gt; tag indicates a Ruleset acting as a leaf node.
 
-In addition, a &lt;validate&gt; Ruleset also potentially carries additional responsibility.  When a Ruletree is invoked, its execution can be evaluated on a whole as a success or failure.  This type of functionality exists for users who might want to know simply if something truly consequential has happened which isn't favorable.  In the event of a failure with a &lt;validate&gt; Ruleset, where "err" is set to "severe" (instead of the default "warning" value), the failure of that Ruleset can result in the Ruletree's execution as being evaluated with the status of failure.
+In addition, a **&lt;validate&gt;** Ruleset also potentially carries additional responsibility.  When a Ruletree is invoked, its execution can be evaluated on a whole as a success or failure.  This type of functionality exists for users who might want to know simply if something truly consequential has happened which isn't favorable.  In the event of a failure with a &lt;validate&gt; Ruleset, where "err" is set to "severe" (instead of the default "warning" value), the failure of that Ruleset can result in the Ruletree's execution as being evaluated with the status of failure.
 
 ## Rule Operators
 These are the codes that indicate the operation of a single rule (i.e., <eval>).  The grammar of a rule resembles the following:
@@ -47,6 +47,8 @@ These are the codes that indicate the operation of a single rule (i.e., <eval>).
 **&lt;eval id="shorthand_name_of_rule2"&gt;(DataSourceId.AttributeName) OPERATOR (DataSource.OtherAttributeName)&lt;/eval&gt;**
 
 **&lt;eval id="shorthand_name_of_rule3"&gt;(DataSourceId.AttributeName) OPERATOR ('LiteralVal', DataSourceId.OtherAttributeName)&lt;/eval&gt;**
+
+The value represented by **DataSourceId.AttributeName** is the primary focus of the rule.  The DataSourceId represents a data provider (i.e., a C# delegate, a table, a Solidity contract, etc.) and the AttributeName represents a particular data point that can be given by the data provider.  Both Sources and Attributes are defined with the data domain, which should be instantiated before the Wonka rules engine is instantiated with the rules (i.e., markup XML).
 
 Where the LHV (i.e., left-hand value) is always an Attribute and the RHV (i.e., right-hand value) of the rule can be a literal value, an Attribute, or a set of values that can be combination of literal values and Attributes.
 
