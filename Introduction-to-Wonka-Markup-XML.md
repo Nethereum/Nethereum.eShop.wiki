@@ -50,7 +50,7 @@ These are the codes that indicate the operation of a single rule (i.e., <eval>).
 
 Where the LHV (i.e., left-hand value) of a rule is always an AttributeName and the RHV (i.e., right-hand value) of the rule can be a literal value, an Attribute, or a set of values that can be combination of literal values and Attributes.
 
-The value represented by **DataSourceId.AttributeName** is the primary focus of the rule.  The DataSourceId represents a data provider (i.e., a C# delegate, a table, a Solidity contract, etc.) and the AttributeName represents a particular data point that can be given by the data provider.  Both Sources and Attributes are defined with the data domain, which should be instantiated before the Wonka rules engine is instantiated with the rules (i.e., markup XML).
+The value represented by **DataSourceId.AttributeName** is the primary focus of the rule.  The DataSourceId represents a data provider (i.e., a C# delegate, a table, a Solidity contract, etc.) and the AttributeName represents a particular data point that can be given by the data provider.  Both Sources and Attributes are defined with [the data domain](https://github.com/Nethereum/Nethereum.eShop/wiki/Introduction-to-Data-Domains-for-the-Wonka-Rules-Engine), which should be instantiated before the Wonka rules engine is instantiated with the rules (i.e., markup XML).
 
 Below is a list of available operators that are ready to use:
 
