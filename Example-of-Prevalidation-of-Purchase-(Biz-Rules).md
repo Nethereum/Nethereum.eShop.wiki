@@ -18,7 +18,7 @@
            <validate err="severe">
                <criteria op="OR">
                    <eval id="eq1">(N.ProductSalesRightsList) == ('WORLD')</eval>
-                   <eval id="cmp3">(N.BuyerResidentCountry) IN (N.ProductSalesRightsList)</eval>
+                   <eval id="in1">(N.BuyerResidentCountry) IN (N.ProductSalesRightsList)</eval>
                </criteria>
 
                <failure_message>ERROR!  Sales rights for item do not exist in buyer's country of residence.</failure_message>
